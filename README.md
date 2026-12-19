@@ -51,6 +51,7 @@ The build is reproducible, and CI regenerates the files and fails if they differ
 | [JetBrainsMono Nerd Font](catalog/jetbrainsmono-nerd-font.md) | editor | the editor lane in nvim | [JetBrains/JetBrainsMono](https://github.com/JetBrains/JetBrainsMono) | OFL-1.1 |
 | [Material Icon Theme](catalog/material-icon-theme.md) | icons |  | [material-extensions/vscode-material-icon-theme](https://github.com/material-extensions/vscode-material-icon-theme) | MIT |
 | [0xProto Nerd Font](catalog/0xproto-nerd-font.md) | terminal | the default terminal font | [0xType/0xProto](https://github.com/0xType/0xProto) | OFL-1.1 |
+| [Hack Nerd Font](catalog/hack-nerd-font.md) | terminal |  | [source-foundry/Hack](https://github.com/source-foundry/Hack) | MIT AND Bitstream-Vera |
 | [IosevkaTerm Nerd Font](catalog/iosevkaterm-nerd-font.md) | terminal | a narrow (0.50em) alternative | [be5invis/Iosevka](https://github.com/be5invis/Iosevka) | OFL-1.1 |
 | [Science Gothic Mono](catalog/science-gothic-mono.md) | terminal | `make` output, through SGR 6 | [roest1/fonts](https://github.com/roest1/fonts) | OFL-1.1 |
 | [Science Gothic](catalog/science-gothic.md) | ui | the tab bar | [googlefonts/science-gothic](https://github.com/googlefonts/science-gothic) | OFL-1.1 |
